@@ -96,19 +96,6 @@ curl -fsSL https://github.com/mattsaund/Kits-Editor-for-Firefox/releases/latest/
 & ([scriptblock]::Create((irm https://github.com/mattsaund/Kits-Editor-for-Firefox/releases/latest/download/install.ps1))) -Uninstall
 ```
 
-## Contributing
-
-**AI policy.** I am open to AI and agentic coding, but the code written needs
-to follow specific guidelines:
-
-1. MUST be human readable, acceptable variable/function names.
-2. Easily traceable, following a good program flow.
-3. Contributors MUST look at and document code and code changes. You need to
-   understand the code that is being written.
-
-**Tests.** `npm test` and `npm run lint`. A version is released by tagging it;
-see `.github/workflows/release.yml`.
-
 ## License and credits
 
 Created by Matthew Saunders (https://msaunders.dev) and Austin Laubach
